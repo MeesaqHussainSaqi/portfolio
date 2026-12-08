@@ -1,10 +1,10 @@
 # Meesaq Hussain
 
-**Software Engineer | Full-Stack Development | MS Computer Science Applicant**
+**Software Engineer | Full-Stack Developer**
 
 Software Engineer with approximately five years of professional experience developing and maintaining enterprise CRM, ERP, and data-driven applications. Experienced in backend architecture, REST API development, relational database design, complex business workflows, and modern web interfaces.
 
-I hold a **BS in Computer Science from UBIT, University of Karachi (2017–2020)**. My professional experience has motivated my interest in Software Engineering research, particularly software verification and validation, model-based testing, and AI-assisted software testing.
+I hold a **BS in Computer Science from UBIT, University of Karachi (2017–2020)**. I enjoy solving practical engineering problems and building maintainable applications, with particular technical interests in software quality, testing, and AI-assisted software engineering.
 
 ## Professional experience
 
@@ -35,25 +35,19 @@ I hold a **BS in Computer Science from UBIT, University of Karachi (2017–2020)
 - **Tools & libraries:** Git, GitHub, NPM, Laravel Sanctum, Spatie Laravel Permission, Redux Toolkit, Axios
 - **Engineering:** Full-stack development, enterprise workflows, authentication and authorization, role-based access control, debugging, maintenance, testing, deployment
 
-## Research interests
+## Technical interests
 
-My proposed research direction is **Configuration-Aware LLM Agents for the Maintenance, Testing, and Evolution of Configurable Software Systems**.
-
-I am interested in investigating how structured information about source code, software features, configuration options, dependencies, documentation, and tests can help LLM-based agents:
-- Understand configurable software systems and identify components affected by a maintenance task.
-- Support software maintenance and evolution with repository- and configuration-aware context.
-- Generate relevant tests and select configurations for systematic testing.
-- Combine LLM assistance with model-based testing, verification, and validation.
-- Improve patch correctness, configuration consistency, and detection of cross-configuration regressions.
-
-Related areas: Software Engineering; Software Verification and Validation; Model-Based Software Testing; AI-Assisted Software Testing and Test Generation; Large Language Models for Software Engineering; Software Maintenance and Evolution; Configurable Software Systems; Software Product Line Engineering.
+I’m interested in reliable maintenance and testing of configurable software systems, including:
+- AI-assisted software engineering and Large Language Models for code maintenance and test generation.
+- Software verification and validation.
+- Model-based software testing.
+- Software maintenance and evolution.
+- Configurable software systems and software product line engineering.
 
 ## Education
 
 **Bachelor of Science in Computer Science**  
 UBIT, University of Karachi · 2017–2020
-
-Relevant coursework: Data Structures & Algorithms, Database Systems, Software Engineering, Artificial Intelligence.
 
 ## Languages
 
