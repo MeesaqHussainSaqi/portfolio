@@ -1,44 +1,71 @@
-# Meesaq Hussain Saqi — Portfolio
+# Meesaq Hussain
 
-**Software Developer · BS Computer Science · Prospective MS Computer Science Student**
+**Software Engineer | Full-Stack Development | MS Computer Science Applicant**
 
-Personal portfolio for software engineering opportunities and international graduate study.
+Software Engineer with approximately five years of professional experience developing and maintaining enterprise CRM, ERP, and data-driven applications. Experienced in backend architecture, REST API development, relational database design, complex business workflows, and modern web interfaces.
 
-## About
+I hold a **BS in Computer Science from UBIT, University of Karachi (2017–2020)**. My professional experience has motivated my interest in Software Engineering research, particularly software verification and validation, model-based testing, and AI-assisted software testing.
 
-I’m a software developer with a Bachelor’s degree in Computer Science and 3–5 years of professional development experience. I’m interested in building practical software, continuing to grow as an engineer, and pursuing international graduate study in Computer Science.
+## Professional experience
 
-## Portfolio website
+### Software Engineer / Full-Stack Developer — UHF Solutions Pvt. Ltd. (2022–2026)
+- Developed and maintained enterprise applications using PHP, Laravel, React, TypeScript, and MySQL.
+- Designed RESTful APIs and backend services for CRM and ERP workflows.
+- Used Repository and Service patterns in maintainable Laravel applications.
+- Built reusable React/TypeScript components and data-driven interfaces.
+- Designed relational schemas, optimized SQL queries, and implemented authentication, authorization, role-based access, and third-party integrations.
 
-The website is built as a lightweight, responsive static site with a modern dark design.
+### PHP / Web Developer — DIDX (2020–2021)
+- Helped migrate a company web portal from core HTML/CSS to React.
+- Implemented backend business logic, CRUD modules, database queries, and application features.
+- Contributed to debugging, maintenance, testing, and deployment.
 
-- **Homepage:** `index.html`
-- **Deployment:** GitHub Pages via GitHub Actions
-- **Default branch:** `develop`
+## Selected projects
 
-## Current sections
+- **Multi-Tenant School ERP SaaS (2026–present):** Independent project covering student, staff, enrollment, fee, permission, invoice, and payment modules. Includes Repository/Service architecture, REST APIs, scoped roles and permissions for multi-campus environments, and automated data processing and invoice generation.
+- **Travel Ticket Reservation System:** BS final-year project; a web-based system for online travel ticket reservations.
+- **Arduino-Based Adaptive Traffic Light System:** Undergraduate prototype using an Arduino, sensors, and LEDs to detect passing vehicles and automatically control traffic signals.
 
-- About and professional overview
-- Selected work (to be populated with verified projects)
-- Engineering strengths
-- International graduate study interests
-- Contact / GitHub profile
+## Technical expertise
 
-## Run locally
+- **Languages:** PHP, JavaScript, TypeScript, SQL/MySQL
+- **Backend:** Laravel, REST APIs, MVC, Eloquent ORM, Repository Pattern, Service Layer
+- **Frontend:** React.js, Vite, HTML5, CSS3, Bootstrap, jQuery
+- **Data & integrations:** MySQL, relational database design, SQL query optimization, third-party API integration
+- **Tools & libraries:** Git, GitHub, NPM, Laravel Sanctum, Spatie Laravel Permission, Redux Toolkit, Axios
+- **Engineering:** Full-stack development, enterprise workflows, authentication and authorization, role-based access control, debugging, maintenance, testing, deployment
 
-Open `index.html` in a browser. No build tools or dependencies are required.
+## Research interests
 
-## Deployment
+My proposed research direction is **Configuration-Aware LLM Agents for the Maintenance, Testing, and Evolution of Configurable Software Systems**.
 
-The workflow in `.github/workflows/deploy.yml` deploys the repository to GitHub Pages when changes are pushed to `develop`. In the repository settings, configure **Pages → Build and deployment → Source: GitHub Actions** if it is not already selected.
+I am interested in investigating how structured information about source code, software features, configuration options, dependencies, documentation, and tests can help LLM-based agents:
+- Understand configurable software systems and identify components affected by a maintenance task.
+- Support software maintenance and evolution with repository- and configuration-aware context.
+- Generate relevant tests and select configurations for systematic testing.
+- Combine LLM assistance with model-based testing, verification, and validation.
+- Improve patch correctness, configuration consistency, and detection of cross-configuration regressions.
 
-## Next improvements
+Related areas: Software Engineering; Software Verification and Validation; Model-Based Software Testing; AI-Assisted Software Testing and Test Generation; Large Language Models for Software Engineering; Software Maintenance and Evolution; Configurable Software Systems; Software Product Line Engineering.
 
-- Add selected projects with accurate descriptions, technology stacks, and source/demo links.
-- Add verified technical skills and employment details.
-- Add professional contact and LinkedIn links.
-- Add CV/resume once the user has supplied the current version.
+## Education
+
+**Bachelor of Science in Computer Science**  
+UBIT, University of Karachi · 2017–2020
+
+Relevant coursework: Data Structures & Algorithms, Database Systems, Software Engineering, Artificial Intelligence.
+
+## Languages
+
+- Urdu — Native
+- English — Professional
+
+## Contact
+
+- Email: [meesaq12@gmail.com](mailto:meesaq12@gmail.com)
+- LinkedIn: [linkedin.com/in/meesaq-hussain](https://www.linkedin.com/in/meesaq-hussain)
+- GitHub: [@MeesaqHussainSaqi](https://github.com/MeesaqHussainSaqi)
 
 ---
 
-*Project details and credentials will be added only after verification.*
+Portfolio website: [Meesaq Hussain — Portfolio](https://MeesaqHussainSaqi.github.io/portfolio/)
