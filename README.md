@@ -56,8 +56,8 @@ UBIT, University of Karachi · 2017–2020
 
 ## Contact
 
-- Email: [meesaq12@gmail.com](mailto:meesaq12@gmail.com)
-- LinkedIn: [linkedin.com/in/meesaq-hussain](https://www.linkedin.com/in/meesaq-hussain)
+- Email: [meesaq12@gmail.com](mailto:meesaq12@gmail.com)\n- Email: [meesaqoffice@gmail.com](mailto:meesaqoffice@gmail.com)\n- Phone: [+92 328 2288164](tel:+923282288164)
+- LinkedIn: [linkedin.com/in/meesaq-hussain-365b9618a](https://www.linkedin.com/in/meesaq-hussain-365b9618a/)
 - GitHub: [@MeesaqHussainSaqi](https://github.com/MeesaqHussainSaqi)
 
 ---
